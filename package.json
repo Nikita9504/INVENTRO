@@ -1,0 +1,11 @@
+{
+  "name": "inventory-management-system",
+  "private": true,
+  "scripts": {
+    "setup": "npm --prefix backend run setup",
+    "start": "npm --prefix backend start",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build"
+  }
+}
